@@ -129,3 +129,7 @@ Copyright 2026 Steve Jennen. See the [BSD 2-Clause License](LICENSE).
 The executable packager in `tools/package_qdos.py` comes from Steve
 Jennen's QLVI project and retains its original notice. The QDOS build uses
 the QDOS GCC toolchain and its runtime libraries.
+
+## Related Projects
+
+Interested in more software for the Sinclair QL? Visit my [GitHub profile](https://github.com/steve-at-oblique) for a collection of my other QL projects.
